@@ -31,17 +31,16 @@
 ### Existing task
 
 1. `git checkout issue/1234`
-2. `git pull origin master`
-3. Inside the php container run the following commands:
+2. When you are in the middle of a task and the master branch has changes before pulling the latest changes **always commit your work first, DON'T FORGET to export your configs (`drush cex`) and commit them as well** , and then you can pull master (`git pull origin master`)
+3. `git pull origin master`
+4. Inside the php container run the following commands:
     1. `composer install`
     2. `drush cr`
     3. `drush updb`
     4. `drush cim`
     5. `drush cr`
     6. Repeat step **iv.** and **v.** Until 'There are no changes to import.'
-4. Continue with steps from step 7 in New Task
-
-> When you are in the middle of a task and the master branch has changes before pulling the latest changes **always commit your work first, DON'T FORGET to export your configs (`drush cex`) and commit them as well** , and then you can pull master (`git pull origin master`)
+5. Continue with steps from step 7 in New Task
 
 ### Prod release
 
